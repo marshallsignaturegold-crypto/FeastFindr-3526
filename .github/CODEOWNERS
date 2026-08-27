@@ -1,0 +1,7 @@
+# Default review ownership
+* @marshallsignaturegold-crypto
+
+# Security and deployment controls
+/SECURITY.md @marshallsignaturegold-crypto
+/.github/ @marshallsignaturegold-crypto
+/ARCHITECTURE.md @marshallsignaturegold-crypto
